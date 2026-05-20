@@ -1,0 +1,20 @@
+gridColumns = 80
+gridRows = 60
+panelWidth = 480
+cellSize = 14
+minGridColumns = 30
+maxGridColumns = 120
+minGridRows = 20
+maxGridRows = 90
+windowWidth = gridColumns * cellSize
+windowHeight = gridRows * cellSize
+totalWindowWidth = windowWidth + panelWidth
+
+fps = 30
+movePerFrames = 2
+minMovePerFrames = 1
+maxMovePerFrames = 12
+gameTitle = "Python Snake"
+foodSeed = 7
+foodSequenceLength = 500
+benchmarkMoveLimit = 20000
